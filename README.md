@@ -83,42 +83,7 @@ Input Image (JPG/PNG)
 
 ---
 
-## 🚀 Quick Start
 
-### 1. Clone & Navigate
-```bash
-git clone https://github.com/inshrahwaseem/dermavision-ai.git
-cd dermavision-ai
-```
-
-### 2. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Run the App
-```bash
-streamlit run main.py
-```
-
-### 4. Open in Browser
-Go to `http://localhost:8501`
-
-Upload any dermatoscopic skin image → get instant classification results!
-
----
-
-## 🏋️ Training Your Own Model
-
-Open `DermaVision_AI_Training.ipynb` in Google Colab:
-
-1. Download HAM10000 dataset from [Kaggle](https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000)
-2. Upload to Colab or mount Google Drive
-3. Run all notebook cells
-4. Download trained `resnet18_skin_cancer.pth`
-5. Place in project root and run Streamlit app
-
----
 
 ## 📂 Project Structure
 
@@ -163,8 +128,3 @@ MIT License — free to use, modify, and deploy.
 
 ---
 
-## 🙋♀️ Author
-
-Built by **Inshrah Khalid** — BS AI @ FAST-NUCES | Full-Stack & AI Developer
-
-[![GitHub](https://img.shields.io/badge/GitHub-inshrahwaseem-black?style=flat-square&logo=github)](https://github.com/inshrahwaseem)
